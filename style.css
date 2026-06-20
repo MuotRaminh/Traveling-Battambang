@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Khmer OS Battambang", Arial, sans-serif;
+}
+
+body{
+    background: white;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.card{
+    width: 90%;
+    max-width: 1000px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color: red;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    line-height: 2;
+    text-align: justify;
+}
+
+header{
+    background: greenyellow;
+    padding: 50px;
+}
+
+nav{
+    text-align: right;
+}
+
+nav a{
+    color: rgb(12, 1, 1);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    color: white;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSf_CqRx4J1cN28jRWY2t2s4gxOO3I6CLSnL2rDPCxTOC1ITm_tbgQSfw&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gallery img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #aeafb0;
+    color:black;
+    text-align: center;
+    padding: 15px;
+}
